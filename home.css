@@ -1,0 +1,140 @@
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #f4cacc;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+}
+h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 6px rgba(11, 8, 8, 0.1);
+    padding: 10px;
+    font-weight:bolder;
+    border-radius: 5px;
+    font-style: italic;
+    color: #9a2b49;
+    text-shadow: 6px 6px 8px rgba(11, 8, 8, 0.2);
+    margin: 0;
+    padding: 25px 0;
+    
+}
+p {
+    font-size: 1.3em;
+    line-height: 1.5;
+    max-width: 600px;
+    margin: 20px auto;
+    color: #021f3a;
+    text-shadow: 4px 4px 6px rgba(11, 8, 8, 0.1);
+
+}
+/* Home container for mascots */
+/* Anchor point */
+/* Anchor container */
+.home {
+    position: relative;
+    padding-top: 60px;   /* space for mascots */
+    min-height: 100vh;
+}
+
+/* Welcome text block */
+.welcome-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* Mascots */
+.mascot {
+    position: absolute;
+    top: -40px;              /* 🔼 attached above heading */
+    width: 300px;            /* 🔍 bigger */
+    background: transparent;
+    box-shadow: none;
+    z-index: 1;
+    pointer-events: none;    /* no accidental clicks */
+    filter: drop-shadow(0 8px 12px rgba(0,0,0,0.15));
+
+}
+
+/* Monkey – extreme left bend */
+.monkey {
+    left: -10px;
+    transform: rotate(25deg);
+    transform-origin: top left;
+}
+
+/* Teddy – extreme right bend */
+.teddy {
+    right: -10px;
+    transform: rotate(-25deg);
+    transform-origin: top right;
+}
+
+.content{
+    font-weight:bolder;
+    font-style: italic;
+    font-size: 40px;
+    color:rgb(132, 84, 22);
+    margin-top: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-shadow: 2px 2px 4px rgba(11, 8, 8, 0.2);
+
+}
+
+.fun-cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px; 
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.funcard{
+    background: #dd4ab3;
+    padding: 35px 20px;
+    border-radius: 20px;
+    font-size: 1.3em;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(22, 18, 18, 0.1);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.funcard:hover{
+    transform: translateY(-25px);
+    background-color:rgb(232, 199, 155)
+}
+
+.funcard h1 {
+    font-size: 30px;
+    margin: 0;
+    color:rgb(72, 3, 15);
+    box-shadow: none;   /* removes heading shadow */
+}
+
+.btn{
+    display: inline-block;
+    background-color: rgb(250, 142, 142);
+    color:bisque;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgb(243, 137, 137);
+    font-size: large;
+    font-style: italic;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 50%;
+    border: none;
+    text-decoration: none;
+    margin-top: 15px;
+    padding: 10px 10px;
+    transition: 0.3s;
+    font-weight: bolder;
+
+}
+
+
+.btn:hover {
+    background: #d6825a;
+    transform: scale(1.08);
+}

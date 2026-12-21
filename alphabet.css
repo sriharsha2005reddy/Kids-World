@@ -1,0 +1,111 @@
+body{
+    background-color: rgb(189, 152, 193);
+    padding: 0px;
+    margin: 0px;
+}
+.home{
+    background-color: rgb(93, 4, 95);
+    border-radius: 5px;
+    box-shadow: 4px 6px 8px rgba(91, 2, 79, 0.696);
+    margin-top: 0px;
+    text-align: center;
+    text-shadow: 6px 6px 8px rgba(11, 8, 8, 0.2);
+    position: relative;
+}
+
+.home h1{
+    color:bisque;
+    font-style: italic;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+    font-size: 65px;
+    margin: 0;
+    padding: 15px 0;
+}
+
+.alphabets-cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px; 
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.card{
+    background: #b65fcc;
+    padding: 35px 30px;
+    border-radius: 20px;
+    font-size: 45px;
+    font-weight: bold;
+    box-shadow: 8px 8px 10px #754083;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+    color:rgb(32, 3, 77);
+    text-decoration: solid;
+    text-shadow: 6px 6px 8px rgba(11, 8, 8, 0.2);
+    margin: 15px;
+    font-family:'Bubblegum Sans', cursive;
+    font-weight: bolder;
+    width: 80%;
+}
+
+.card:hover{
+    transform: translateY(-50px);
+    background-color:rgb(133, 121, 105)
+}
+
+.card p{
+    font-size: 30px;
+    margin: 0px;
+    padding: 0px;
+    font-weight: bolder;
+    color:rgba(35, 2, 84, 0.744);
+    font-family: 'Nunito', sans-serif;
+    font-style:normal;
+}
+.card h1:hover{
+    color:rgb(2, 36, 97);
+}
+
+button{
+    color: rgb(125, 155, 164);
+    font-size: 25px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(64, 46, 80);
+    text-shadow: 6px 6px 8px rgba(8, 5, 5, 0.2);
+    box-shadow: 0 4px 8px #83568f;
+    width: 70%;
+    padding: 5px;
+    margin-top: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+}
+
+button:hover{
+    background: rgb(108, 80, 132);
+    transform: scale(1.08);
+}
+
+.last{
+    display: block;
+    background-color: rgb(93, 4, 95);
+    color:bisque;
+    border-radius: 10px;
+    box-shadow:  0 -8px 8px rgba(91, 2, 79, 0.696);;
+    font-size: 55px;
+    font-style: italic;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 100%;
+    border: none;
+    text-decoration: none;
+    margin-top: 15px;
+    padding: 10px 10px;
+    transition: 0.3s;
+    font-weight: bolder;
+    text-align: center;
+    text-shadow:  6px 6px 8px rgba(11, 8, 8, 0.2);
+    
+}
