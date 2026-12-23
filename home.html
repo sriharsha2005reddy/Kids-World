@@ -5,14 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Twinkovia Stars Playtastic Land</title>
     <link rel="stylesheet" href="home.css">
+    <script>
+    let currentUser = localStorage.getItem("currentUser");
+
+    if (!currentUser) {
+        window.location.href = "login.html";
+    }
+</script>
 </head>
 <body>
     <div class="home">
         <img src="monkey.png" class="mascot monkey" alt="Monkey saying hello">
         <img src="teddy.png" class="mascot teddy" alt="Teddy saying hello">
 
+        <button onclick="logout()">Logout</button>
+
         <div class="welcome-content">
-        <h1>Welcome to Twinkovia Stars Playtastic Land!</h1>
+        <h1 id="welcomeMessage">Welcome to Twinkovia Stars Playtastic Land!</h1>
         <p>Discover a world of fun and learning for your little ones. Explore our educational resources, games, and activities designed to spark creativity and curiosity in children.</p>
         </div>
 
@@ -46,4 +55,18 @@
         </div>
         
     </div>
+
+    <script>
+    let user = JSON.parse(localStorage.getItem("currentUser"));
+
+    if (user) {
+        document.getElementById("welcomeMessage").innerHTML =
+            "Welcome " + user.name + " to Twinkovia Stars Playtastic Land!";
+    }
+</script>
+
+<script src="auth.js"></script>
+</body>
+</html>
+    </body>
 </html>

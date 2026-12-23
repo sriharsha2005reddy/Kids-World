@@ -4,7 +4,6 @@ body{
     margin: 0;
     padding: 20px;
     text-align: center;
-    width: 100%;
 }
 h1 {
     font-size: 55px;
@@ -137,4 +136,58 @@ p {
 .btn:hover {
     background: #d6825a;
     transform: scale(1.08);
+}
+button {
+    background-color: #9a2b49;
+    color: bisque;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 25px;
+    cursor: pointer;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+button:hover {
+    background-color: #d6825a;
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+
+    .fun-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .mascot {
+        width: 180px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .fun-cards {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .mascot {
+        width: 110px;
+    }
+
+    .content {
+        font-size: 30px;
+    }
+
 }
